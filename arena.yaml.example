@@ -1,0 +1,14 @@
+name: "my-team"
+version: "1.1.0"
+competition: "grounded-reasoning"
+agent:
+  type: "harness"
+  harness_name: "opencode"
+  model: "openrouter/deepseek/deepseek-v3.2"
+  prompt_template_path: "prompts/example_prompt.j2"
+  config:
+    reasoning_effort: "high"
+  env:
+    OPENROUTER_API_KEY: "${oc.env:OPENROUTER_API_KEY,''}"
+environment:
+  timeout_per_task: 600
