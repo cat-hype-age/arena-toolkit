@@ -2,7 +2,7 @@
 
 **Test your OfficeQA solutions locally without waiting for the official arena.**
 
-The Sentient Arena's evaluation infrastructure has been unreliable. This toolkit lets you run the full 246-question OfficeQA benchmark on your own machine using the same Docker-based harness, scoring function, and corpus that the arena uses.
+The Sentient Arena's evaluation infrastructure is a work in progress. This toolkit lets you run the full 246-question OfficeQA benchmark on your own machine using the same Docker-based harness, scoring function, and corpus that the arena uses.
 
 Built by the [Ground Wire](https://github.com/cat-hype-age/ground-wire) team during Sentient Arena Cohort 0.
 
